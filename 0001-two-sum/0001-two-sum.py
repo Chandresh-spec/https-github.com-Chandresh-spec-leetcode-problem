@@ -2,13 +2,17 @@ from typing import List
 
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-        hashmap={}
         for i in range(len(nums)):
+            for j in range(len(nums)):
 
-            if target-nums[i] in hashmap:
-                return [i,hashmap[target-nums[i]]]
+                if j!=i:
+                    sum_of=nums[i]+nums[j]
+
+                    if sum_of==target:
+                        return [i,j]
             
-            hashmap[nums[i]]=i
+        return -1
+        
         
 
         
