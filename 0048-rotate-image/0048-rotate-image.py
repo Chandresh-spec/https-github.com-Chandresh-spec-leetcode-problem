@@ -6,16 +6,15 @@ class Solution:
 
         n=len(matrix[0])
         m=len(matrix)
-        arr=[[0 for _ in range(n)]for _ in range(n)]
-        for i in range(m):
-            for j in range(n):
-                arr[j][n-i-1]=matrix[i][j]
+        for i in range(n):
+            for j in range(i+1,n):
+
+                matrix[i][j],matrix[j][i]=matrix[j][i],matrix[i][j]
         
 
+
+        for row in range(n):
+            matrix[row].reverse()
         
-        for i in range(m):
-            for j in range(m):
-                matrix[i][j]=arr[i][j]
 
         return matrix
-        
