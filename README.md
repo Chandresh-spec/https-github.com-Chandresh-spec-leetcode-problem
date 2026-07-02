@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0136-single-number) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0189-rotate-array) |
 ## Bit Manipulation
 |  |
@@ -51,5 +53,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
