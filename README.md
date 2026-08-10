@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0229-majority-element-ii) |
+| [0424-longest-repeating-character-replacement](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0424-longest-repeating-character-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0079-word-search](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0079-word-search) |
+| [0424-longest-repeating-character-replacement](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0424-longest-repeating-character-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0424-longest-repeating-character-replacement) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
