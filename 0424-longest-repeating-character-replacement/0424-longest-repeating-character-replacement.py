@@ -8,7 +8,7 @@ class Solution:
             hashmap[s[i]]=hashmap.get(s[i],0)+1
             max_freq=max(hashmap.values())
 
-            if i-j+1-max_freq>k:
+            while i-j+1-max_freq>k:
                 hashmap[s[j]]-=1
                 j+=1
 
