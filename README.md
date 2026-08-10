@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0229-majority-element-ii) |
 ## Binary Search
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0079-word-search](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0079-word-search) |
 ## Depth-First Search
 |  |
@@ -102,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0144-binary-tree-preorder-traversal) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
