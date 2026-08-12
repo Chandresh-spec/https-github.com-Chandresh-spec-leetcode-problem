@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0485-max-consecutive-ones) |
 | [0930-binary-subarrays-with-sum](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1248-count-number-of-nice-subarrays) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Hash Table
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0424-longest-repeating-character-replacement) |
 | [0930-binary-subarrays-with-sum](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0930-binary-subarrays-with-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1248-count-number-of-nice-subarrays) |
 ## Binary Search
 |  |
 | ------- |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0189-rotate-array) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1248-count-number-of-nice-subarrays) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -117,9 +120,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0424-longest-repeating-character-replacement) |
 | [0930-binary-subarrays-with-sum](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1248-count-number-of-nice-subarrays) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/1248-count-number-of-nice-subarrays) |
 <!---LeetCode Topics End-->
