@@ -1,11 +1,11 @@
 class Solution:
     def removeDuplicates(self, nums: List[int]) -> int:
         j=0
-        for i in range(1,len(nums)):
-            if nums[i]>nums[j]:
+        n = len(nums)
+        for i in range(1,n):
+            if nums[i] > nums[j]:
                 j+=1
-                nums[i],nums[j]=nums[j],nums[i]
-
-            
+                nums[j],nums[i] = nums[i],nums[j]
+        
         return j+1
-       
+        
