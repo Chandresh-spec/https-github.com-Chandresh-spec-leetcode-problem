@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0040-combination-sum-ii) |
 | [0048-rotate-image](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0079-word-search) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
@@ -146,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Chandresh-spec/https-github.com-Chandresh-spec-leetcode-problem/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
