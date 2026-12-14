@@ -22,14 +22,22 @@ class Solution:
         # return n
 
 
-        xor=0
-        n=len(nums)
-        for i in range(n):
-            xor^=nums[i]
+        # xor=0
+        # n=len(nums)
+        # for i in range(n):
+        #     xor^=nums[i]
             
-        for i in range(n+1):
-            xor^=i
+        # for i in range(n+1):
+        #     xor^=i
         
 
-        return xor
+        # return xor
+        
+
+        n=len(nums)
+        for i in range(n+1):
+            if i not in nums:
+                return i
+        
+        
 
