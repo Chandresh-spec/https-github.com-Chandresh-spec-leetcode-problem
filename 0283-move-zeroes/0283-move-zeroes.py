@@ -5,16 +5,11 @@ class Solution:
         """
 
         n=len(nums)
-        copy_arr = [0] * n 
-        j=0
-        for i in range (n):
+        j = 0
+        for i in range(n):
             if nums[i] != 0:
-                copy_arr[j] = nums[i]
-                j+=1
+                nums[i],nums[j] = nums[j] ,nums[i]
+                j += 1
             
-        
-        for j in range(n):
-            nums[j] = copy_arr[j]
-        
         return nums
         
