@@ -5,63 +5,36 @@ class Solution:
 
         """
         # n=len(nums)
-        # arr=[0]*n
-        # j=0
-        # k=k%n
-
-        # for i in range(n-k,n):
-        #     arr[j]=nums[i]
-        #     j+=1
+        # for i in range(k):
+        #     nums.insert(0,nums[n-1])
+        #     nums.pop()
         
-        # for i in range(n-k):
-        #     arr[j]=nums[i]
-        #     j+=1
-        
-
-        # for i in range(len(nums)):
-        #     nums[i]=arr[i]
-        
-
-
         # return nums
+        
+        if len(nums)==1:
+            return nums
 
+        def reverse_ele(start,end,arr):
+            while start <= end:
+                arr[start],arr[end]=arr[end],arr[start]
 
-        lb=0
-        ub=len(nums)-1
+                start+=1
+                end-=1
+            
+            return arr
+        
         n=len(nums)
         k=k%n
-        
-        while lb <= ub :
+        nums=reverse_ele(0,n-1,nums)
 
-            nums[lb],nums[ub]=nums[ub],nums[lb]
-            lb+=1
-            ub-=1
-        
+        nums=reverse_ele(0,k-1,nums)
 
-     
-
-
-        lb=0
-        ub=k-1
-
-        while lb <=ub:
-            nums[lb],nums[ub]=nums[ub],nums[lb]
-            lb+=1
-            ub-=1
-        
-
-
-
-        lb=k
-        ub=len(nums)-1
-
-        while lb <=ub:
-            nums[lb],nums[ub]=nums[ub],nums[lb]
-            lb+=1
-            ub-=1
+        nums=reverse_ele(k,n-1,nums)
 
         return nums
-            
+
+        
+
         
         
     
