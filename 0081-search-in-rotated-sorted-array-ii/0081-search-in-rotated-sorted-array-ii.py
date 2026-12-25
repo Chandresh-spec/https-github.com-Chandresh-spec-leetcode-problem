@@ -9,12 +9,7 @@ class Solution:
                     return True
                 lb+=1
                 continue
-            if nums[mid]==nums[ub]:
-                if nums[ub]==target:
-                    return True
-                ub-=1
-                continue
-
+            
             if nums[mid]==target:
                 return True
 
